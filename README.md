@@ -6,16 +6,19 @@ A local Muslim woman from Shivamogga checks every profile by hand and looks afte
 
 ## How it works
 
-- **WhatsApp first.** There is no app and no Google Form at the start. Families send their details straight to a WhatsApp Business number (a photo, a biodata, a voice note or a message), or the helper takes them over the phone.
-- **The helper does the rest.** She types the details into a private Google Sheet, verifies the family on the phone, checks one ID, makes a one-page biodata with the photo blurred, and sends good matches to families on WhatsApp.
-- **Contacts only with consent.** Phone numbers and clear photos are shared only when both families say yes.
-- **An app comes later.** At about 300 verified profiles we build a simple app or website so families can find a partner. Profile creation and verification stay manual: no profile goes live until the helper has checked it.
+- **Collected on WhatsApp.** There is no form. Families send their details straight to a WhatsApp Business number (a photo, a biodata, a voice note or a message), or the helper takes them over the phone.
+- **Checked by hand.** The helper verifies the family on the phone and checks one ID.
+- **Listed in an invite-only app.** She adds each verified profile to the app and gives the family a username and first password on WhatsApp. They set their own password on first login. Nobody can sign up alone.
+- **Details open, contacts closed.** Logged-in families see all profile details, but not phone numbers or photos.
+- **Listed until married.** A profile stays in the app until the helper confirms the person got married. She can mark it "Engaged" or "On hold" instead of deleting it. A family can always ask to remove its own profile.
+- **Contacts only when both agree.** When a family asks to connect, she asks the other family. If they agree, she shares photos and phone numbers on WhatsApp.
 
 ## Pricing
 
-- **Free for the first year.** No charge, even when a match leads to a nikah.
-- **Happiness gift.** A family may give something out of happiness, in any amount. We never ask for it or set an amount.
-- **After the first year: ₹500 for 4 months.** We say this from day one, so nobody feels tricked later. No upsells and no hidden charges.
+- **Free for the first 6 months.** Joining, looking at profiles and connecting cost nothing.
+- **After that: ₹100 to connect.** Joining and looking stay free. The family that asks to connect pays ₹100 by UPI, but only if the other family says yes. If they say no, nothing is charged.
+- **Happiness gift.** A family may give something out of happiness after a nikah. We never ask for it.
+- No upsells and no hidden charges. We say the price from day one.
 
 Local bureaus charge about ₹5,000 for 3 months, and the big apps charge ₹4,000 to ₹7,000 for 3 months.
 
@@ -52,4 +55,4 @@ Full research: [Karnataka Muslim matrimony: competitor check](https://claude.ai/
 - [Helper work plan (English)](docs/helper-plan.md): a short plan for the helper.
 - [Helper work plan (Roman Urdu)](docs/helper-plan-roman-urdu.md): the same plan in Roman Urdu.
 
-Some early ideas in the competitor check, such as a Google Form and a price of ₹2,000 to ₹3,000, were later dropped. The decisions in this README and the launch plan are the current ones.
+Some early ideas were later dropped: a Google Form, a price of ₹2,000 to ₹3,000, and "free for a year, then ₹500 for 4 months". The decisions in this README and the launch plan are the current ones.

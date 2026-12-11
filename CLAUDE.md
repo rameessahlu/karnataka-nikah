@@ -10,11 +10,13 @@ Right now the repo holds plans and notes only. There is no code yet.
 
 ## Decisions already made (do not reopen without asking)
 
-- **WhatsApp first.** Families share details directly on WhatsApp or by phone. No Google Form. The helper types details into a private Google Sheet.
-- **Manual verification always.** The helper calls the person and a parent, checks one ID, and marks the profile "Verified". This stays manual even after the app exists.
-- **The app comes later**, at about 300 verified profiles. It is for families to find a partner. Profiles can start on WhatsApp or the app, but none goes live until the helper approves it.
-- **Pricing:** free for the first year. Optional "happiness gifts" are welcome but never asked for and have no set amount. After that, ₹500 for 4 months. No upsells, no hidden charges.
-- **Privacy:** photos stay blurred until both families agree. Contacts are shared only with both families' approval. ID files are deleted after checking (DPDP Act consent first). Use a separate business WhatsApp number.
+- **Collected on WhatsApp.** Families share details directly on WhatsApp or by phone. No form.
+- **Manual verification always.** The helper calls the person or a parent and checks one ID before a profile goes in the app.
+- **Invite-only app (Firebase).** The helper adds each verified profile and creates a username and first password for the family, sent on WhatsApp. The family sets its own password on first login. No self sign-up.
+- **What the app shows:** all profile details to logged-in families, but never phone numbers or photos. Those are shared by hand on WhatsApp.
+- **Pricing:** free for the first 6 months. After that, joining and looking stay free, and the family that asks to connect pays ₹100 (UPI), only when the other family accepts. If they decline, nothing is charged. Contacts are shared only if the other family agrees. Optional happiness gifts are never asked for. No upsells, no hidden charges. (Replaced the earlier "free first year, then ₹500 for 4 months".)
+- **Profiles stay until marriage.** Nobody is removed until the helper confirms they married. "Engaged" and "On hold" pause a profile without deleting. Exceptions: a family's own request to delete (DPDP Act, Play Store rules) and scammers.
+- **Privacy:** contacts and photos are shared only with both families' approval. ID files are deleted after checking (DPDP Act consent first). Use a separate business WhatsApp number.
 - **Growth order:** Shivamogga and nearby towns, then Davangere and Chikkamagaluru, then Bangalore and the rest of Karnataka.
 
 ## Files

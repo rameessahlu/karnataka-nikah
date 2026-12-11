@@ -4,7 +4,7 @@
 
 We are helping Muslim families across Karnataka find a good match for nikah. We start in Shivamogga and nearby towns, then grow to the rest of Karnataka. Every profile is checked by you, so families can trust us.
 
-For now, everything runs on **WhatsApp**. There is no app yet.
+You collect everything on **WhatsApp**. Verified profiles are listed in our **app**, where families can see each other's details.
 
 ## Your target
 
@@ -13,24 +13,20 @@ For now, everything runs on **WhatsApp**. There is no app yet.
 ## What you do
 
 1. **Find families.** Talk to people you know, masjid committees and local WhatsApp groups in Shivamogga, Bhadravati, Sagar, Shikaripura, Sorab and nearby towns. For the masjid committees, get help from Sibgath or another trusted contact. We will print notices for the masjids to put up.
-2. **Collect details.** The family sends their details straight to WhatsApp, as a photo, a biodata, a voice note or a message, whatever is easiest for them. You can also take the details over the phone. Then you type the details into the Google Sheet yourself.
-3. **Verify.** Call the person **and** a parent. Check one ID (Aadhaar with the number hidden, a voter ID or a driving licence). Make sure the name, age and town match.
-4. **Make the biodata.** Use the template to make a one-page biodata. Keep the photo blurred.
-5. **Save it.** Add the profile to the Google Sheet and mark it "Verified".
-6. **Share matches.** Send suitable biodatas to families on WhatsApp.
-7. **Share contacts only when both families say yes.**
+2. **Collect details.** The family sends their details straight to WhatsApp, as a photo, a biodata, a voice note or a message, whatever is easiest for them. You can also take the details over the phone.
+3. **Verify.** Call the person **or** a parent. Check one ID (Aadhaar with the number hidden, a voter ID or a driving licence). Make sure the name, age and town match.
+4. **Add them to the app.** Type the details into the app. Do not add the phone number or photos to the app.
+5. **Send the login.** Make a username and a first password for the family, and send them on WhatsApp. The family sets their own password the first time they log in.
+6. **Handle requests to connect.** When a family wants to connect with a profile in the app, they will tell you on WhatsApp. Ask the other family if they agree.
+7. **Share contacts if they say yes.** Share the photos and phone numbers with both families on WhatsApp. For the first 6 months this is free. After that, first ask the family that made the request for ₹100 by UPI, and share contacts once it comes in. If the other family says no, nobody pays anything.
 8. **Answer questions.** Reply to families on WhatsApp the same day.
 
 ## Rules to remember
 
-- **It is free.** Families pay nothing for the first year. If a family wants to give something out of happiness, they can, but never ask for it.
-- **Keep it private.** Never share a phone number or a clear photo without the family's permission.
+- **It is free for the first 6 months.** After that, a family pays only ₹100, and only when the other family accepts its request. Never ask for any other money. If a family wants to give a gift out of happiness, they can, but never ask for it.
+- **No photos or phone numbers in the app.** Share them on WhatsApp only after both families say yes.
+- **Never remove a profile unless the person got married.** Confirm the marriage with the family first. If a family is engaged or wants a break, mark the profile "Engaged" or "On hold" instead. If a family asks you to remove its own profile, remove it.
+- **Keep logins private.** Never share one family's login with another.
 - **Delete ID photos** once you have checked them.
-- **Block anyone suspicious,** such as people who ask for money or investment, have no family contact, or whose ID doesn't match. Tell Ramees.
+- **Block anyone suspicious,** such as people who ask for money or investment, have no family contact, or whose ID doesn't match. Remove them from the app and tell Ramees.
 - **Use only the business WhatsApp number,** not your personal one.
-
-## Later: the app
-
-When we have enough profiles, we will make an app. Families will use the app to **find a partner**.
-
-Your work stays the same. Families can start a profile on WhatsApp or on the app, but **you still check and approve every profile by hand.** Nobody shows up on the app until you have verified them.

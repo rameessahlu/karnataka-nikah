@@ -4,7 +4,7 @@
 
 Hum poore Karnataka ki Muslim families ko nikah ke liye achha rishta dhoondhne mein madad kar rahe hain. Shuruaat Shivamogga aur aas-paas ke shehron se hogi, phir poore Karnataka mein badhenge. Har profile aap khud check karengi, taaki families humpar bharosa kar sakein.
 
-Abhi sab kaam **WhatsApp** par hoga. Abhi koi app nahi hai.
+Saari details aap **WhatsApp** par lengi. Verify kiye gaye profiles hamare **app** mein dikhenge, jahan families ek doosre ki details dekh sakti hain.
 
 ## Aapka target
 
@@ -13,24 +13,20 @@ Abhi sab kaam **WhatsApp** par hoga. Abhi koi app nahi hai.
 ## Aapko kya karna hai
 
 1. **Families dhoondhiye.** Apne jaan-pehchaan walon, masjid committees aur local WhatsApp groups se baat kijiye: Shivamogga, Bhadravati, Sagar, Shikaripura, Sorab aur aas-paas ke shehar. Masjid committees tak pahunchne ke liye Sibgath ya kisi aur bharosemand shakhs ki madad lijiye. Hum masjidon ke liye notice print karwayenge.
-2. **Details lijiye.** Family apni details seedha WhatsApp par bheje: photo, biodata, voice note ya message, jo bhi aasaan ho. Aap phone par bhi details le sakti hain. Phir aap khud details Google Sheet mein bhariye.
-3. **Verify kijiye.** Ladke ya ladki **aur** unke walid ya walida se phone par baat kijiye. Ek ID check kijiye (Aadhaar, jiska number chhupa ho, ya voter ID ya driving licence). Naam, umar aur shehar match hone chahiye.
-4. **Biodata banaiye.** Template se ek page ka biodata banaiye. Photo blur rakhiye.
-5. **Save kijiye.** Profile ko Google Sheet mein daaliye aur "Verified" likhiye.
-6. **Rishte bhejiye.** Sahi biodata families ko WhatsApp par bhejiye.
-7. **Phone number tabhi dijiye jab dono families haan kahein.**
+2. **Details lijiye.** Family apni details seedha WhatsApp par bheje: photo, biodata, voice note ya message, jo bhi aasaan ho. Aap phone par bhi details le sakti hain.
+3. **Verify kijiye.** Ladke ya ladki **ya** unke walid ya walida se phone par baat kijiye. Ek ID check kijiye (Aadhaar, jiska number chhupa ho, ya voter ID ya driving licence). Naam, umar aur shehar match hone chahiye.
+4. **App mein daaliye.** Details app mein bhariye. Phone number aur photo app mein mat daaliye.
+5. **Login bhejiye.** Family ke liye ek username aur pehla password banaiye, aur WhatsApp par bhejiye. Family pehli baar login karte waqt apna password khud badlegi.
+6. **Milne ki request sambhaliye.** Jab koi family app mein kisi profile se milna chahe, wo aapko WhatsApp par batayegi. Doosri family se poochhiye ki kya wo raazi hain.
+7. **Haan ho to contact dijiye.** Dono families ko photo aur phone number WhatsApp par dijiye. Pehle 6 mahine ye free hai. Uske baad, request karne wali family se pehle UPI se ₹100 lijiye, aur paisa aane ke baad contact dijiye. Agar doosri family mana kare, to koi paisa nahi lagega.
 8. **Sawaalon ka jawab dijiye.** Families ko usi din WhatsApp par jawab dijiye.
 
 ## Yaad rakhne wali baatein
 
-- **Ye free hai.** Pehle saal families se koi paisa nahi liya jayega. Agar koi family khushi se kuch dena chahe to de sakti hai, lekin aap kabhi khud mat maangiye.
-- **Privacy rakhiye.** Family ki ijazat ke bina kisi ka phone number ya saaf photo kabhi share mat kijiye.
+- **Pehle 6 mahine sab free hai.** Uske baad family sirf ₹100 deti hai, aur sirf tab jab doosri family uski request maan le. Iske alawa kabhi koi paisa mat maangiye. Agar koi family khushi se tohfa dena chahe to de sakti hai, lekin aap kabhi khud mat maangiye.
+- **App mein photo ya phone number nahi.** Ye sirf WhatsApp par dijiye, jab dono families haan kahein.
+- **Kisi ka profile tab tak mat hataiye jab tak shaadi na ho jaye.** Pehle family se shaadi ki tasdeeq kijiye. Agar rishta tay ho gaya ho ya family kuch waqt rukna chahe, to profile ko "Engaged" ya "On hold" kijiye, hataiye mat. Agar family khud apna profile hatane ko kahe, to hata dijiye.
+- **Login private rakhiye.** Ek family ka login kabhi doosri family ko mat dijiye.
 - **ID ki photo delete kijiye** jab check ho jaye.
-- **Shak ho to block kijiye.** Jaise koi paisa ya investment ki baat kare, family ka contact na de, ya ID match na ho. Ramees ko bataiye.
+- **Shak ho to block kijiye.** Jaise koi paisa ya investment ki baat kare, family ka contact na de, ya ID match na ho. Unhe app se hataiye aur Ramees ko bataiye.
 - **Sirf business wala WhatsApp number istemal kijiye,** apna personal number nahi.
-
-## Baad mein: App
-
-Jab kaafi profiles ho jayenge, hum ek app banayenge. Families app se **rishta dhoondhengi**.
-
-Aapka kaam wahi rahega. Families WhatsApp par ya app par profile shuru kar sakti hain, lekin **har profile aap hi check karke approve karengi.** Jab tak aap verify nahi karengi, koi bhi profile app par nahi dikhega.

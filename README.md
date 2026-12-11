@@ -54,5 +54,7 @@ Full research: [Karnataka Muslim matrimony: competitor check](https://claude.ai/
 - [Launch plan](docs/launch-plan.md): the full plan, with steps, pricing, the helper's daily routine, privacy rules, targets and risks.
 - [Helper work plan (English)](docs/helper-plan.md): a short plan for the helper.
 - [Helper work plan (Roman Urdu)](docs/helper-plan-roman-urdu.md): the same plan in Roman Urdu.
+- [The app](app/README.md): how the app is built, how to set it up, and how the helper uses it.
+- [Play Store checklist](docs/play-store-checklist.md): what Google asks for before the app goes live.
 
 Some early ideas were later dropped: a Google Form, a price of ₹2,000 to ₹3,000, and "free for a year, then ₹500 for 4 months". The decisions in this README and the launch plan are the current ones.

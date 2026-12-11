@@ -1,0 +1,10 @@
+{
+  "_comment": "The one place for the app's name and links. Change these when the name is final. Android reads appName and applicationId from here too. applicationId can never change after the first Play Store upload.",
+  "appName": "Nikah App",
+  "appNameUrdu": "نکاح ایپ",
+  "applicationId": "app.nikah.placeholder",
+  "supportWhatsApp": "910000000000",
+  "privacyPolicyUrl": "https://example.web.app/privacy",
+  "termsUrl": "https://example.web.app/terms",
+  "deleteAccountUrl": "https://example.web.app/delete-account"
+}

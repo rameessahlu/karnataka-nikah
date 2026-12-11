@@ -17,6 +17,7 @@ Right now the repo holds plans and notes only. There is no code yet.
 - **Pricing:** free for the first 6 months. After that, joining and looking stay free, and the family that asks to connect pays ₹100 (UPI), only when the other family accepts. If they decline, nothing is charged. Contacts are shared only if the other family agrees. Optional happiness gifts are never asked for. No upsells, no hidden charges. (Replaced the earlier "free first year, then ₹500 for 4 months".)
 - **Profiles stay until marriage.** Nobody is removed until the helper confirms they married. "Engaged" and "On hold" pause a profile without deleting. Exceptions: a family's own request to delete (DPDP Act, Play Store rules) and scammers.
 - **Privacy:** contacts and photos are shared only with both families' approval. ID files are deleted after checking (DPDP Act consent first). Use a separate business WhatsApp number.
+- **Legal rules:** list only men 21+ and women 18+ (checked on ID). Confirm the person's own consent when a parent registers. DPDP consent before saving, matchmaking use only, delete on request. No marriage guarantees. Ramees is the grievance contact.
 - **Growth order:** Shivamogga and nearby towns, then Davangere and Chikkamagaluru, then Bangalore and the rest of Karnataka.
 
 ## Files

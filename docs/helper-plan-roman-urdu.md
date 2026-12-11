@@ -30,3 +30,18 @@ Saari details aap **WhatsApp** par lengi. Verify kiye gaye profiles hamare **app
 - **ID ki photo delete kijiye** jab check ho jaye.
 - **Shak ho to block kijiye.** Jaise koi paisa ya investment ki baat kare, family ka contact na de, ya ID match na ho. Unhe app se hataiye aur Ramees ko bataiye.
 - **Sirf business wala WhatsApp number istemal kijiye,** apna personal number nahi.
+
+## Qanoon ke zaroori qaide
+
+Ye qaide Hindustan ke qanoon se hain. Inhe har baar maaniye.
+
+- **Umar.** Sirf 21 saal ya usse zyada umar ke ladke aur 18 saal ya usse zyada umar ki ladkiyon ka profile daaliye. Verify karte waqt ID mein umar check kijiye. Isse kam umar wale ka profile kabhi mat daaliye, chahe family kahe.
+- **Ladke ya ladki ki apni marzi.** Agar walid ya walida profile banwayein, to ladke ya ladki se bhi baat kijiye aur pakka kijiye ki wo khud raazi hain.
+- **Details save karne se pehle poochhiye.** Family ko saaf bataiye ki details sirf rishta dhoondhne ke liye istemal hongi, aur unki haan lijiye.
+- **Details sirf rishte ke liye.** Kisi aur kaam mein mat lijiye, aur hamari service ke bahar kisi ko mat dijiye.
+- **Privacy rakhiye.** Dono families ki marzi ke bina phone number ya photo kabhi share mat kijiye.
+- **Kahein to delete kijiye.** Agar family apni details hatane ko kahe, to sab delete kijiye aur Ramees ko bataiye.
+- **ID ki copy mat rakhiye.** Check karte hi ID ki photo delete kijiye.
+- **Koi waada mat kijiye.** Kabhi mat kahiye ki shaadi ya rishta pakka ho jayega.
+- **Fake ya badtameez profile jaldi hataiye,** aur usi din Ramees ko bataiye.
+- **Shikayat Ramees ko.** Agar koi family shikayat kare, to note kijiye aur Ramees ko bataiye. Shikayatein wahi sambhalenge.

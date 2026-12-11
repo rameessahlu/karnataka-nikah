@@ -22,6 +22,15 @@ A local Muslim woman from Shivamogga checks every profile by hand and looks afte
 
 Local bureaus charge about ₹5,000 for 3 months, and the big apps charge ₹4,000 to ₹7,000 for 3 months.
 
+## Rules we follow
+
+- **Age:** we only list men aged 21 or over and women aged 18 or over, the legal ages for marriage. The helper checks age on the ID. We never list a minor.
+- **The person's own consent:** if a parent registers someone, the helper confirms the son or daughter agrees to be listed.
+- **Data protection (DPDP Act):** we ask before saving details, use them only for matchmaking, keep them private, share numbers and photos only when both families agree, delete them when asked, and delete ID copies after checking.
+- **Honest service:** we never promise a marriage, we remove fake or abusive profiles quickly, and complaints go to Ramees as the grievance contact.
+
+This is general guidance, not legal advice. A local lawyer should check the privacy policy and terms once before launch.
+
 ## Where we start
 
 Shivamogga and nearby towns: Bhadravati, Sagar, Shikaripura, Sorab, Siralkoppa, Tirthahalli and Hosanagara. Next come Davangere and Chikkamagaluru, and later Bangalore.

@@ -30,3 +30,18 @@ You collect everything on **WhatsApp**. Verified profiles are listed in our **ap
 - **Delete ID photos** once you have checked them.
 - **Block anyone suspicious,** such as people who ask for money or investment, have no family contact, or whose ID doesn't match. Remove them from the app and tell Ramees.
 - **Use only the business WhatsApp number,** not your personal one.
+
+## Rules you must follow (the law)
+
+These rules come from Indian law. Please follow them every time.
+
+- **Age.** Only list men who are 21 or older and women who are 18 or older. Check the age on the ID when you verify. Never list anyone younger, even if the family asks.
+- **The person must agree.** If a parent registers a son or daughter, talk to the son or daughter too and make sure they agree to be listed.
+- **Ask before saving details.** Before you save anyone's details, tell the family clearly that we will use them only for finding a match, and get their yes.
+- **Use details only for matchmaking.** Never use them for anything else, and never give them to anyone outside our service.
+- **Keep it private.** Never share a phone number or photo unless both families agree.
+- **Delete when asked.** If a family asks you to delete their details, delete everything and tell Ramees.
+- **Don't keep ID copies.** Delete ID photos as soon as you have checked them.
+- **No promises.** Never promise that a family will get married or find a match for sure.
+- **Remove fake or abusive profiles quickly,** and tell Ramees the same day.
+- **Complaints go to Ramees.** If a family complains, note it down and pass it to Ramees, who handles complaints.

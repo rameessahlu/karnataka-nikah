@@ -12,7 +12,7 @@ For now, everything runs on **WhatsApp**. There is no app yet.
 
 ## What you do
 
-1. **Find families.** Talk to people you know, masjid committees and local WhatsApp groups in Shivamogga, Bhadravati, Sagar, Shikaripura, Sorab and nearby towns.
+1. **Find families.** Talk to people you know, masjid committees and local WhatsApp groups in Shivamogga, Bhadravati, Sagar, Shikaripura, Sorab and nearby towns. For the masjid committees, get help from Sibgath or another trusted contact. We will print notices for the masjids to put up.
 2. **Collect details.** The family sends their details straight to WhatsApp, as a photo, a biodata, a voice note or a message, whatever is easiest for them. You can also take the details over the phone. Then you type the details into the Google Sheet yourself.
 3. **Verify.** Call the person **and** a parent. Check one ID (Aadhaar with the number hidden, a voter ID or a driving licence). Make sure the name, age and town match.
 4. **Make the biodata.** Use the template to make a one-page biodata. Keep the photo blurred.

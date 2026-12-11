@@ -33,10 +33,12 @@ An app with no profiles helps no one. First, collect verified families. Build th
 5. If both families agree, she shares contact details. A family's contact details are never shared without its say.
 
 **Getting the word out:**
-- Talk to masjid committees and imams in Shivamogga, Bhadravati, Sagar, Shikaripura, Sorab and Siralkoppa.
+- Talk to people you know first, then masjid committees and imams in Shivamogga, Bhadravati, Sagar, Shikaripura, Sorab, Siralkoppa and nearby towns.
+- Get help from Sibgath or another trusted contact to reach the masjid committees.
+- Print simple notices for the masjids to put up.
 - Use her own contacts and family network.
 - Post in local community WhatsApp groups and women's groups.
-- Put up a simple poster at masjids after Jumma: "Verified nikah profiles for Shivamogga families. Free for the first year."
+- Put up the printed notice at masjids after Jumma: "Verified nikah profiles for Shivamogga families. Free for the first year."
 - Ask every happy family to tell two more.
 
 ## Step 2: Build a simple app or website (at about 300 verified profiles)

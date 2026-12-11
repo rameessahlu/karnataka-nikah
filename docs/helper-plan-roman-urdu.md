@@ -12,7 +12,7 @@ Abhi sab kaam **WhatsApp** par hoga. Abhi koi app nahi hai.
 
 ## Aapko kya karna hai
 
-1. **Families dhoondhiye.** Apne jaan-pehchaan walon, masjid committees aur local WhatsApp groups se baat kijiye: Shivamogga, Bhadravati, Sagar, Shikaripura, Sorab aur aas-paas ke shehar.
+1. **Families dhoondhiye.** Apne jaan-pehchaan walon, masjid committees aur local WhatsApp groups se baat kijiye: Shivamogga, Bhadravati, Sagar, Shikaripura, Sorab aur aas-paas ke shehar. Masjid committees tak pahunchne ke liye Sibgath ya kisi aur bharosemand shakhs ki madad lijiye. Hum masjidon ke liye notice print karwayenge.
 2. **Details lijiye.** Family apni details seedha WhatsApp par bheje: photo, biodata, voice note ya message, jo bhi aasaan ho. Aap phone par bhi details le sakti hain. Phir aap khud details Google Sheet mein bhariye.
 3. **Verify kijiye.** Ladke ya ladki **aur** unke walid ya walida se phone par baat kijiye. Ek ID check kijiye (Aadhaar, jiska number chhupa ho, ya voter ID ya driving licence). Naam, umar aur shehar match hone chahiye.
 4. **Biodata banaiye.** Template se ek page ka biodata banaiye. Photo blur rakhiye.

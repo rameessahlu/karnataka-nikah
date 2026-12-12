@@ -25,8 +25,8 @@ Right now the repo holds plans and notes only. There is no code yet.
 
 - `README.md`: summary of the idea, decisions and competitor findings.
 - `docs/launch-plan.md`: the full launch plan.
-- `docs/coordinator-plan.md`: the Rishta Coordinator's work plan in English, including her career path (Rishta Coordinator, Senior Coordinator, Regional Manager, Operations Head).
-- `docs/coordinator-plan-roman-urdu.md` (and `.pdf`): the same plan in Roman Urdu. Keep it in step with the English version, and remake the PDF when it changes.
+- `docs/coordinator-plan.md` (and `.pdf`): the Rishta Coordinator's work plan in English, including her career path (Rishta Coordinator, Senior Coordinator, Regional Manager, Operations Head).
+- `docs/coordinator-plan-roman-urdu.md` (and `.pdf`): the same plan in Roman Urdu. Keep it in step with the English version, and remake both PDFs when the plans change.
 
 Competitor research lives in a Claude Doc: https://claude.ai/artifact/8fzx6yxzHpC2HgTcA8P5qg. Its early ideas of a Google Form and ₹2,000 to ₹3,000 pricing were dropped.
 

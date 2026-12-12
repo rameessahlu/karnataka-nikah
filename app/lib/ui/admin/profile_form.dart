@@ -6,7 +6,7 @@ import '../../data/models.dart';
 import '../common.dart';
 import 'admin_profile.dart';
 
-/// The helper adds a verified profile (and its login), or edits one.
+/// The Rishta Coordinator adds a verified profile (and its login), or edits one.
 class ProfileForm extends StatefulWidget {
   const ProfileForm({super.key, this.existing});
   final Profile? existing;

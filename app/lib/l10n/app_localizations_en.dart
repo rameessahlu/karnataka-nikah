@@ -63,7 +63,8 @@ class LEn extends L {
   String get loginTitle => 'Log in';
 
   @override
-  String get loginSubtitle => 'Only families checked by our helper can log in.';
+  String get loginSubtitle =>
+      'Only families checked by our Rishta Coordinator can log in.';
 
   @override
   String get username => 'Username';
@@ -119,7 +120,7 @@ class LEn extends L {
 
   @override
   String get termsBody =>
-      '• Every family here was checked by our helper by phone.\n• Photos and phone numbers are never shown in the app.\n• Be respectful. Never ask anyone for money.\n• Report anything that feels wrong.';
+      '• Every family here was checked by our Rishta Coordinator by phone.\n• Photos and phone numbers are never shown in the app.\n• Be respectful. Never ask anyone for money.\n• Report anything that feels wrong.';
 
   @override
   String get termsAge =>
@@ -144,7 +145,7 @@ class LEn extends L {
   String get tabAccount => 'My account';
 
   @override
-  String get tabHelper => 'Helper';
+  String get tabCoordinator => 'Rishta Coordinator';
 
   @override
   String get browseEmpty => 'No profiles match. Try fewer filters.';
@@ -268,11 +269,11 @@ class LEn extends L {
   String get statusRemoved => 'Removed';
 
   @override
-  String get verifiedBadge => 'Checked by our helper';
+  String get verifiedBadge => 'Checked by our Rishta Coordinator';
 
   @override
   String get noPhotosNote =>
-      'Photos and phone numbers are not shown in the app. If both families agree, our helper shares them on WhatsApp.';
+      'Photos and phone numbers are not shown in the app. If both families agree, our Rishta Coordinator shares them on WhatsApp.';
 
   @override
   String get sendInterest => 'Send interest';
@@ -293,11 +294,11 @@ class LEn extends L {
 
   @override
   String get interestConfirmFree =>
-      'It is free. If they accept, our helper will contact both families on WhatsApp.';
+      'It is free. If they accept, our Rishta Coordinator will contact both families on WhatsApp.';
 
   @override
   String interestConfirmFee(int fee) {
-    return 'If they accept, you pay ₹$fee by UPI before our helper shares contacts. If they don\'t, you pay nothing.';
+    return 'If they accept, you pay ₹$fee by UPI before our Rishta Coordinator shares contacts. If they don\'t, you pay nothing.';
   }
 
   @override
@@ -338,7 +339,7 @@ class LEn extends L {
 
   @override
   String get acceptConfirm =>
-      'Accept this interest? Our helper will share both families\' phone numbers on WhatsApp.';
+      'Accept this interest? Our Rishta Coordinator will share both families\' phone numbers on WhatsApp.';
 
   @override
   String get declineConfirm =>
@@ -358,11 +359,11 @@ class LEn extends L {
 
   @override
   String get acceptedNextStep =>
-      'Our helper will contact both families on WhatsApp.';
+      'Our Rishta Coordinator will contact both families on WhatsApp.';
 
   @override
   String feeDue(int fee) {
-    return '₹$fee to pay by UPI when our helper asks.';
+    return '₹$fee to pay by UPI when our Rishta Coordinator asks.';
   }
 
   @override
@@ -399,7 +400,8 @@ class LEn extends L {
   String get reportDetails => 'More details (optional)';
 
   @override
-  String get reportSent => 'Thank you. Our helper will look into it.';
+  String get reportSent =>
+      'Thank you. Our Rishta Coordinator will look into it.';
 
   @override
   String get block => 'Block';
@@ -488,7 +490,8 @@ class LEn extends L {
   String get verifiedCheck => 'I checked this family by phone and saw one ID';
 
   @override
-  String get privateSection => 'Private (only the helper sees this)';
+  String get privateSection =>
+      'Private (only the Rishta Coordinator sees this)';
 
   @override
   String get phone => 'Phone (WhatsApp)';

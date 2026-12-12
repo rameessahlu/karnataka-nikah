@@ -199,7 +199,7 @@ abstract class L {
   /// No description provided for @loginSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Only families checked by our helper can log in.'**
+  /// **'Only families checked by our Rishta Coordinator can log in.'**
   String get loginSubtitle;
 
   /// No description provided for @username.
@@ -301,7 +301,7 @@ abstract class L {
   /// No description provided for @termsBody.
   ///
   /// In en, this message translates to:
-  /// **'• Every family here was checked by our helper by phone.\n• Photos and phone numbers are never shown in the app.\n• Be respectful. Never ask anyone for money.\n• Report anything that feels wrong.'**
+  /// **'• Every family here was checked by our Rishta Coordinator by phone.\n• Photos and phone numbers are never shown in the app.\n• Be respectful. Never ask anyone for money.\n• Report anything that feels wrong.'**
   String get termsBody;
 
   /// No description provided for @termsAge.
@@ -346,11 +346,11 @@ abstract class L {
   /// **'My account'**
   String get tabAccount;
 
-  /// No description provided for @tabHelper.
+  /// No description provided for @tabCoordinator.
   ///
   /// In en, this message translates to:
-  /// **'Helper'**
-  String get tabHelper;
+  /// **'Rishta Coordinator'**
+  String get tabCoordinator;
 
   /// No description provided for @browseEmpty.
   ///
@@ -589,13 +589,13 @@ abstract class L {
   /// No description provided for @verifiedBadge.
   ///
   /// In en, this message translates to:
-  /// **'Checked by our helper'**
+  /// **'Checked by our Rishta Coordinator'**
   String get verifiedBadge;
 
   /// No description provided for @noPhotosNote.
   ///
   /// In en, this message translates to:
-  /// **'Photos and phone numbers are not shown in the app. If both families agree, our helper shares them on WhatsApp.'**
+  /// **'Photos and phone numbers are not shown in the app. If both families agree, our Rishta Coordinator shares them on WhatsApp.'**
   String get noPhotosNote;
 
   /// No description provided for @sendInterest.
@@ -631,13 +631,13 @@ abstract class L {
   /// No description provided for @interestConfirmFree.
   ///
   /// In en, this message translates to:
-  /// **'It is free. If they accept, our helper will contact both families on WhatsApp.'**
+  /// **'It is free. If they accept, our Rishta Coordinator will contact both families on WhatsApp.'**
   String get interestConfirmFree;
 
   /// No description provided for @interestConfirmFee.
   ///
   /// In en, this message translates to:
-  /// **'If they accept, you pay ₹{fee} by UPI before our helper shares contacts. If they don\'t, you pay nothing.'**
+  /// **'If they accept, you pay ₹{fee} by UPI before our Rishta Coordinator shares contacts. If they don\'t, you pay nothing.'**
   String interestConfirmFee(int fee);
 
   /// No description provided for @errDailyLimit.
@@ -709,7 +709,7 @@ abstract class L {
   /// No description provided for @acceptConfirm.
   ///
   /// In en, this message translates to:
-  /// **'Accept this interest? Our helper will share both families\' phone numbers on WhatsApp.'**
+  /// **'Accept this interest? Our Rishta Coordinator will share both families\' phone numbers on WhatsApp.'**
   String get acceptConfirm;
 
   /// No description provided for @declineConfirm.
@@ -745,13 +745,13 @@ abstract class L {
   /// No description provided for @acceptedNextStep.
   ///
   /// In en, this message translates to:
-  /// **'Our helper will contact both families on WhatsApp.'**
+  /// **'Our Rishta Coordinator will contact both families on WhatsApp.'**
   String get acceptedNextStep;
 
   /// No description provided for @feeDue.
   ///
   /// In en, this message translates to:
-  /// **'₹{fee} to pay by UPI when our helper asks.'**
+  /// **'₹{fee} to pay by UPI when our Rishta Coordinator asks.'**
   String feeDue(int fee);
 
   /// No description provided for @feeNotDue.
@@ -823,7 +823,7 @@ abstract class L {
   /// No description provided for @reportSent.
   ///
   /// In en, this message translates to:
-  /// **'Thank you. Our helper will look into it.'**
+  /// **'Thank you. Our Rishta Coordinator will look into it.'**
   String get reportSent;
 
   /// No description provided for @block.
@@ -985,7 +985,7 @@ abstract class L {
   /// No description provided for @privateSection.
   ///
   /// In en, this message translates to:
-  /// **'Private (only the helper sees this)'**
+  /// **'Private (only the Rishta Coordinator sees this)'**
   String get privateSection;
 
   /// No description provided for @phone.

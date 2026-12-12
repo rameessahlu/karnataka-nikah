@@ -3,7 +3,7 @@
  *
  * Everything that needs special power lives here, so the app itself can
  * never do it on its own:
- *  - the helper creates logins, resets passwords and changes a profile's status
+ *  - the Rishta Coordinator creates logins, resets passwords and changes a profile's status
  *  - a family sends an interest (at most 5 a day), accepts or declines one
  *  - a family deletes its own account (Play Store and DPDP Act rule)
  *
@@ -75,7 +75,7 @@ async function requireAdmin(req: CallableRequest): Promise<string> {
   const uid = req.auth?.uid;
   if (!uid) throw new HttpsError("unauthenticated", "Please log in.");
   const admin = await db.doc(`admins/${uid}`).get();
-  if (!admin.exists) throw new HttpsError("permission-denied", "Only the helper can do this.");
+  if (!admin.exists) throw new HttpsError("permission-denied", "Only the Rishta Coordinator can do this.");
   return uid;
 }
 
@@ -108,7 +108,7 @@ function oneOf<T extends string>(v: unknown, field: string, allowed: readonly T[
   return v as T;
 }
 
-/** Profile fields the helper can set. Phone numbers never go here. */
+/** Profile fields the Rishta Coordinator can set. Phone numbers never go here. */
 export function cleanProfile(input: Record<string, unknown>) {
   const gender = oneOf(input.gender, "gender", GENDERS);
   const dobStr = str(input.dob, "dob", { required: true, max: 10 });
@@ -156,10 +156,10 @@ function cleanPrivate(input: Record<string, unknown>) {
   };
 }
 
-// ---------- helper (admin) functions ----------
+// ---------- Rishta Coordinator (admin) functions ----------
 
 /**
- * The helper adds a verified profile and makes its login in one step.
+ * The Rishta Coordinator adds a verified profile and makes its login in one step.
  * Returns the username and a first password to send on WhatsApp.
  */
 export const createMember = onCall(async (req) => {
@@ -226,7 +226,7 @@ export const createMember = onCall(async (req) => {
   return { uid: authUser.uid, profileId: profileRef.id, code, username, password };
 });
 
-/** The helper resets a forgotten password. Returns a new first password. */
+/** The Rishta Coordinator resets a forgotten password. Returns a new first password. */
 export const resetPassword = onCall(async (req) => {
   await requireAdmin(req);
   const profileId = str(req.data?.profileId, "profileId", { required: true, max: 64 });
@@ -241,7 +241,7 @@ export const resetPassword = onCall(async (req) => {
 });
 
 /**
- * The helper changes a profile's status.
+ * The Rishta Coordinator changes a profile's status.
  * active: listed. engaged / on_hold: hidden, login still works.
  * married / removed (scammer): hidden and the login is switched off.
  */
@@ -272,7 +272,7 @@ export const setProfileStatus = onCall(async (req) => {
   return { ok: true };
 });
 
-/** The helper deletes a profile and its login for good. */
+/** The Rishta Coordinator deletes a profile and its login for good. */
 export const deleteMember = onCall(async (req) => {
   await requireAdmin(req);
   const profileId = str(req.data?.profileId, "profileId", { required: true, max: 64 });

@@ -5,7 +5,7 @@ What Google asks for before the app can go live, and what to answer. Do these af
 ## 1. Developer account
 
 - Sign up at <https://play.google.com/console>. It costs $25 once.
-- A **personal** account must run a **closed test with at least 12 testers for 14 days in a row** before it can publish. Ask the helper, family and friends to join early. An **organization** account (needs a D-U-N-S number for a registered business) skips this rule.
+- A **personal** account must run a **closed test with at least 12 testers for 14 days in a row** before it can publish. Ask the Rishta Coordinator, family and friends to join early. An **organization** account (needs a D-U-N-S number for a registered business) skips this rule.
 - Since 31 August 2026, new apps must target Android 16 (API 36). Our app already does.
 
 ## 2. Before uploading
@@ -35,7 +35,7 @@ What Google asks for before the app can go live, and what to answer. Do these af
 | Data | Collected? | Shared? | Why |
 | --- | --- | --- | --- |
 | Name | Yes | No | App functionality (shown to logged-in families) |
-| Phone number | Yes (typed by the helper) | No | Account management. Never shown in the app |
+| Phone number | Yes (typed by the Rishta Coordinator) | No | Account management. Never shown in the app |
 | Date of birth / age | Yes | No | App functionality |
 | Other personal info (religion, community, education, job, marital status) | Yes | No | App functionality |
 | User IDs (username) | Yes | No | Account management |
@@ -48,7 +48,7 @@ What Google asks for before the app can go live, and what to answer. Do these af
 
 ## 5. Reviewer login
 
-Make a real family login for the reviewer with the helper's **Add profile** screen:
+Make a real family login for the reviewer with the Rishta Coordinator's **Add profile** screen:
 
 - Username `playreview`, a sample male profile (age 21+), city Shivamogga.
 - Log in once yourself to set its password and accept the terms, then give that password to Google.

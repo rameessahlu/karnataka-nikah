@@ -1,8 +1,8 @@
-// Fills the local emulator with a helper, sample families and settings,
+// Fills the local emulator with a Rishta Coordinator, sample families and settings,
 // so the app can be tried without a real Firebase project.
 // Run while `npm run serve` is running:
 //   node scripts/seed-emulator.mjs
-// Logins: helper / helper-pass-1, and demo / demo-pass-1 (a family).
+// Logins: coordinator / coordinator-pass-1, and demo / demo-pass-1 (a family).
 process.env.FIREBASE_AUTH_EMULATOR_HOST ??= "127.0.0.1:9099";
 process.env.FIRESTORE_EMULATOR_HOST ??= "127.0.0.1:8080";
 import { initializeApp } from "firebase-admin/app";
@@ -24,8 +24,8 @@ async function login(username, password) {
   }
 }
 
-const helper = await login("helper", "helper-pass-1");
-await db.doc(`admins/${helper.uid}`).set({ name: "Helper", username: "helper" });
+const coordinator = await login("coordinator", "coordinator-pass-1");
+await db.doc(`admins/${coordinator.uid}`).set({ name: "Rishta Coordinator", username: "coordinator" });
 await db.doc("config/app").set({
   freeUntil: Timestamp.fromDate(new Date(Date.now() + 180 * 86400000)),
   connectFeeInr: 100,
@@ -55,7 +55,7 @@ for (const [username, gender, dob, name, city, education, occupation, community,
     religiousPractice: "Prays five times. Wears hijab.".replace(gender === "male" ? " Wears hijab." : "", ""),
     about: "Simple, family-minded and kind.",
     partnerPreferences: "A practising, educated family from Shivamogga district.",
-    status: "active", ownerUid: u.uid, createdAt: now, updatedAt: now, verifiedAt: now, verifiedBy: helper.uid,
+    status: "active", ownerUid: u.uid, createdAt: now, updatedAt: now, verifiedAt: now, verifiedBy: coordinator.uid,
   });
   await db.doc(`private/${profileId}`).set({ phone: "+910000000000", guardianName: "Father", username, uid: u.uid });
   await db.doc(`users/${u.uid}`).set({
@@ -72,5 +72,5 @@ await db.doc("interests/p_ayesha_p_demo").set({
   fromCode: ay.get("code"), toCode: de.get("code"), status: "pending", feeApplies: false, feeInr: 0,
   feePaid: false, contactsShared: false, createdAt: Timestamp.now(), respondedAt: null,
 });
-console.log("Seeded. Logins: helper / helper-pass-1, demo / demo-pass-1");
+console.log("Seeded. Logins: coordinator / coordinator-pass-1, demo / demo-pass-1");
 process.exit(0);

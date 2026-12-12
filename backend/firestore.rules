@@ -24,7 +24,7 @@ service cloud.firestore {
       return request.resource.data.diff(resource.data).affectedKeys().hasOnly(keys);
     }
 
-    // Helper and owner accounts. Added by hand in the Firebase console.
+    // Rishta Coordinator and owner accounts. Added by hand in the Firebase console.
     match /admins/{uid} {
       allow read: if signedIn() && request.auth.uid == uid;
       allow write: if false;
@@ -49,7 +49,7 @@ service cloud.firestore {
       allow read: if isAdmin()
         || (isMember() && (resource.data.status == 'active'
                            || resource.data.ownerUid == request.auth.uid));
-      // The helper may fix details. Code, owner and status change only
+      // The Rishta Coordinator may fix details. Code, owner and status change only
       // through Cloud Functions.
       allow update: if isAdmin()
         && !request.resource.data.diff(resource.data).affectedKeys()
@@ -57,7 +57,7 @@ service cloud.firestore {
       allow create, delete: if false;
     }
 
-    // Phone numbers, guardian, ID-check note. Helper only.
+    // Phone numbers, guardian, ID-check note. Rishta Coordinator only.
     match /private/{profileId} {
       allow read: if isAdmin();
       allow update: if isAdmin()
@@ -70,13 +70,13 @@ service cloud.firestore {
       allow read: if isAdmin()
         || (isMember() && (resource.data.fromUid == request.auth.uid
                            || resource.data.toUid == request.auth.uid));
-      // The helper records that the fee came in and that contacts were shared.
+      // The Rishta Coordinator records that the fee came in and that contacts were shared.
       allow update: if isAdmin()
-        && onlyChanges(['feePaid', 'contactsShared', 'helperNote', 'handledAt']);
+        && onlyChanges(['feePaid', 'contactsShared', 'coordinatorNote', 'handledAt']);
       allow create, delete: if false;
     }
 
-    // "Report this profile". Families can write, only the helper can read.
+    // "Report this profile". Families can write, only the Rishta Coordinator can read.
     match /reports/{id} {
       allow create: if isMember()
         && request.resource.data.keys().hasOnly(['reporterUid', 'profileId', 'reason', 'details', 'status', 'createdAt'])
@@ -88,7 +88,7 @@ service cloud.firestore {
         && request.resource.data.status == 'open'
         && request.resource.data.createdAt == request.time;
       allow read: if isAdmin();
-      allow update: if isAdmin() && onlyChanges(['status', 'helperNote']);
+      allow update: if isAdmin() && onlyChanges(['status', 'coordinatorNote']);
       allow delete: if false;
     }
 

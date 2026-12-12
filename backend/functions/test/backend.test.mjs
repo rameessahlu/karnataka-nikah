@@ -43,11 +43,11 @@ function dobForAge(age) {
   return d.toISOString().slice(0, 10);
 }
 
-const helper = client();
+const coordinator = client();
 const members = {};
 
 async function addMember(username, gender, age, extra = {}) {
-  const res = await helper.call("createMember", {
+  const res = await coordinator.call("createMember", {
     username,
     verified: true,
     profile: { name: username, gender, dob: dobForAge(age), city: "Shivamogga", education: "B.Com", ...extra },
@@ -58,13 +58,13 @@ async function addMember(username, gender, age, extra = {}) {
 }
 
 before(async () => {
-  const u = await aAuth.createUser({ email: `helper@${DOMAIN}`, password: "helper-pass-1" });
-  await aDb.doc(`admins/${u.uid}`).set({ name: "Helper" });
+  const u = await aAuth.createUser({ email: `coordinator@${DOMAIN}`, password: "coordinator-pass-1" });
+  await aDb.doc(`admins/${u.uid}`).set({ name: "Rishta Coordinator" });
   await aDb.doc("config/app").set({ freeUntil: Timestamp.fromMillis(Date.now() + 86400000 * 180), connectFeeInr: 100 });
-  await login(helper, "helper", "helper-pass-1");
+  await login(coordinator, "coordinator", "coordinator-pass-1");
 });
 
-test("helper adds verified profiles and gets a first password", async () => {
+test("coordinator adds verified profiles and gets a first password", async () => {
   const a = await addMember("ayesha01", "female", 22);
   assert.match(a.password, /^[a-z]{4}[2-9]{4}$/);
   assert.match(a.code, /^B\d{4}$/);
@@ -79,7 +79,7 @@ test("too young or unverified profiles are refused", async () => {
   await assert.rejects(addMember("young01", "male", 20), /at least 21/);
   await assert.rejects(addMember("young02", "female", 17), /at least 18/);
   await assert.rejects(
-    helper.call("createMember", { username: "nover01", profile: { name: "x", gender: "male", dob: dobForAge(30), city: "x" }, private: { phone: "1" } }),
+    coordinator.call("createMember", { username: "nover01", profile: { name: "x", gender: "male", dob: dobForAge(30), city: "x" }, private: { phone: "1" } }),
     /verified/,
   );
   await assert.rejects(addMember("ayesha01", "female", 22), /taken/);
@@ -88,7 +88,7 @@ test("too young or unverified profiles are refused", async () => {
 test("a family cannot create logins", async () => {
   const c = client();
   await login(c, "imran01", members.imran01.password);
-  await assert.rejects(c.call("createMember", { username: "hacker1" }), /helper/);
+  await assert.rejects(c.call("createMember", { username: "hacker1" }), /Rishta Coordinator/);
   await deleteApp(c.app);
 });
 
@@ -111,12 +111,12 @@ test("families see active profiles but never private details", async () => {
 });
 
 test("on-hold profiles are hidden from others", async () => {
-  await helper.call("setProfileStatus", { profileId: members.zubair01.profileId, status: "on_hold" });
+  await coordinator.call("setProfileStatus", { profileId: members.zubair01.profileId, status: "on_hold" });
   const c = client();
   await login(c, "ayesha01", members.ayesha01.password);
   await assert.rejects(getDoc(doc(c.db, "profiles", members.zubair01.profileId)));
   await assert.rejects(c.call("sendInterest", { toProfileId: members.zubair01.profileId }), /not-available/);
-  await helper.call("setProfileStatus", { profileId: members.zubair01.profileId, status: "active" });
+  await coordinator.call("setProfileStatus", { profileId: members.zubair01.profileId, status: "active" });
   const p = await getDoc(doc(c.db, "profiles", members.zubair01.profileId));
   assert.equal(p.get("status"), "active");
   await deleteApp(c.app);
@@ -143,8 +143,8 @@ test("interests: send, no repeats, same gender refused, accept and decline", asy
   await assert.rejects(updateDoc(doc(ayesha.db, "interests", r.id), { feePaid: true }));
   await ayesha.call("respondInterest", { id: r.id, accept: true });
   await assert.rejects(ayesha.call("respondInterest", { id: r.id, accept: false }), /already-answered/);
-  // the helper marks contacts shared
-  await updateDoc(doc(helper.db, "interests", r.id), { contactsShared: true, feePaid: false });
+  // the coordinator marks contacts shared
+  await updateDoc(doc(coordinator.db, "interests", r.id), { contactsShared: true, feePaid: false });
   // a family can't read someone else's interests
   const farhan = client();
   await login(farhan, "farhan01", members.farhan01.password);
@@ -173,7 +173,7 @@ test("blocked families cannot send interest", async () => {
 });
 
 test("fee applies after the free period", async () => {
-  await updateDoc(doc(helper.db, "config", "app"), { freeUntil: new Date(Date.now() - 1000) });
+  await updateDoc(doc(coordinator.db, "config", "app"), { freeUntil: new Date(Date.now() - 1000) });
   const c = client();
   await login(c, "zubair01", members.zubair01.password);
   const r = await c.call("sendInterest", { toProfileId: members.girl1x.profileId });
@@ -182,7 +182,7 @@ test("fee applies after the free period", async () => {
   await deleteApp(c.app);
 });
 
-test("reports go to the helper only", async () => {
+test("reports go to the coordinator only", async () => {
   const c = client();
   await login(c, "imran01", members.imran01.password);
   const ref = await addDoc(collection(c.db, "reports"), {
@@ -193,13 +193,13 @@ test("reports go to the helper only", async () => {
   await assert.rejects(addDoc(collection(c.db, "reports"), {
     reporterUid: "someone-else", profileId: "x", reason: "money", details: "", status: "open", createdAt: serverTimestamp(),
   }));
-  const seen = await getDoc(doc(helper.db, "reports", ref.id));
+  const seen = await getDoc(doc(coordinator.db, "reports", ref.id));
   assert.equal(seen.get("reason"), "money");
   await deleteApp(c.app);
 });
 
 test("password reset gives a new first password", async () => {
-  const r = await helper.call("resetPassword", { profileId: members.farhan01.profileId });
+  const r = await coordinator.call("resetPassword", { profileId: members.farhan01.profileId });
   const c = client();
   await assert.rejects(login(c, "farhan01", members.farhan01.password));
   await login(c, "farhan01", r.password);
@@ -210,7 +210,7 @@ test("password reset gives a new first password", async () => {
 });
 
 test("married profiles are hidden and the login is switched off", async () => {
-  await helper.call("setProfileStatus", { profileId: members.zubair01.profileId, status: "married" });
+  await coordinator.call("setProfileStatus", { profileId: members.zubair01.profileId, status: "married" });
   const c = client();
   await assert.rejects(login(c, "zubair01", members.zubair01.password), /disabled/);
   await deleteApp(c.app);

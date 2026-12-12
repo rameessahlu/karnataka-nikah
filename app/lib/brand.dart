@@ -21,7 +21,7 @@ class Brand {
   String get appName => _s('appName', 'Nikah App');
   String get appNameUrdu => _s('appNameUrdu', appName);
   String nameFor(String languageCode) => languageCode == 'ur' ? appNameUrdu : appName;
-  /// Set from the helper's Settings screen once logged in; wins over brand.json.
+  /// Set from the Rishta Coordinator's Settings screen once logged in; wins over brand.json.
   String supportOverride = '';
   String get supportWhatsApp => supportOverride.isNotEmpty ? supportOverride : _s('supportWhatsApp', '');
   String get privacyPolicyUrl => _s('privacyPolicyUrl', '');

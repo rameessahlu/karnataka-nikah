@@ -63,7 +63,7 @@ class LUr extends L {
 
   @override
   String get loginSubtitle =>
-      'صرف وہی خاندان لاگ اِن کر سکتے ہیں جن کی جانچ ہماری مددگار نے کی ہے۔';
+      'صرف وہی خاندان لاگ اِن کر سکتے ہیں جن کی جانچ ہماری رشتہ کوآرڈینیٹر نے کی ہے۔';
 
   @override
   String get username => 'یوزر نیم';
@@ -120,7 +120,7 @@ class LUr extends L {
 
   @override
   String get termsBody =>
-      '• یہاں ہر خاندان کی جانچ ہماری مددگار نے فون پر کی ہے۔\n• تصویریں اور فون نمبر ایپ میں کبھی نہیں دکھائے جاتے۔\n• ادب سے بات کریں۔ کسی سے کبھی پیسے نہ مانگیں۔\n• کچھ غلط لگے تو رپورٹ کریں۔';
+      '• یہاں ہر خاندان کی جانچ ہماری رشتہ کوآرڈینیٹر نے فون پر کی ہے۔\n• تصویریں اور فون نمبر ایپ میں کبھی نہیں دکھائے جاتے۔\n• ادب سے بات کریں۔ کسی سے کبھی پیسے نہ مانگیں۔\n• کچھ غلط لگے تو رپورٹ کریں۔';
 
   @override
   String get termsAge =>
@@ -145,7 +145,7 @@ class LUr extends L {
   String get tabAccount => 'میرا اکاؤنٹ';
 
   @override
-  String get tabHelper => 'مددگار';
+  String get tabCoordinator => 'رشتہ کوآرڈینیٹر';
 
   @override
   String get browseEmpty => 'کوئی پروفائل نہیں ملا۔ کم فلٹر لگا کر دیکھیں۔';
@@ -269,11 +269,11 @@ class LUr extends L {
   String get statusRemoved => 'ہٹا دیا گیا';
 
   @override
-  String get verifiedBadge => 'ہماری مددگار سے تصدیق شدہ';
+  String get verifiedBadge => 'ہماری رشتہ کوآرڈینیٹر سے تصدیق شدہ';
 
   @override
   String get noPhotosNote =>
-      'تصویریں اور فون نمبر ایپ میں نہیں دکھائے جاتے۔ دونوں خاندان راضی ہوں تو ہماری مددگار واٹس ایپ پر بھیج دیتی ہیں۔';
+      'تصویریں اور فون نمبر ایپ میں نہیں دکھائے جاتے۔ دونوں خاندان راضی ہوں تو ہماری رشتہ کوآرڈینیٹر واٹس ایپ پر بھیج دیتی ہیں۔';
 
   @override
   String get sendInterest => 'دلچسپی بھیجیں';
@@ -294,7 +294,7 @@ class LUr extends L {
 
   @override
   String get interestConfirmFree =>
-      'یہ مفت ہے۔ اگر وہ قبول کریں تو ہماری مددگار دونوں خاندانوں سے واٹس ایپ پر رابطہ کریں گی۔';
+      'یہ مفت ہے۔ اگر وہ قبول کریں تو ہماری رشتہ کوآرڈینیٹر دونوں خاندانوں سے واٹس ایپ پر رابطہ کریں گی۔';
 
   @override
   String interestConfirmFee(int fee) {
@@ -339,7 +339,7 @@ class LUr extends L {
 
   @override
   String get acceptConfirm =>
-      'یہ دلچسپی قبول کریں؟ ہماری مددگار دونوں خاندانوں کے فون نمبر واٹس ایپ پر بھیجیں گی۔';
+      'یہ دلچسپی قبول کریں؟ ہماری رشتہ کوآرڈینیٹر دونوں خاندانوں کے فون نمبر واٹس ایپ پر بھیجیں گی۔';
 
   @override
   String get declineConfirm =>
@@ -359,11 +359,11 @@ class LUr extends L {
 
   @override
   String get acceptedNextStep =>
-      'ہماری مددگار دونوں خاندانوں سے واٹس ایپ پر رابطہ کریں گی۔';
+      'ہماری رشتہ کوآرڈینیٹر دونوں خاندانوں سے واٹس ایپ پر رابطہ کریں گی۔';
 
   @override
   String feeDue(int fee) {
-    return 'مددگار کے کہنے پر UPI سے ₹$fee ادا کرنا ہے۔';
+    return 'رشتہ کوآرڈینیٹر کے کہنے پر UPI سے ₹$fee ادا کرنا ہے۔';
   }
 
   @override
@@ -400,7 +400,7 @@ class LUr extends L {
   String get reportDetails => 'مزید تفصیل (اختیاری)';
 
   @override
-  String get reportSent => 'شکریہ۔ ہماری مددگار اسے دیکھیں گی۔';
+  String get reportSent => 'شکریہ۔ ہماری رشتہ کوآرڈینیٹر اسے دیکھیں گی۔';
 
   @override
   String get block => 'بلاک کریں';
@@ -491,7 +491,7 @@ class LUr extends L {
       'میں نے اس خاندان سے فون پر بات کی اور ایک شناختی کارڈ دیکھا';
 
   @override
-  String get privateSection => 'نجی (صرف مددگار دیکھ سکتی ہیں)';
+  String get privateSection => 'نجی (صرف رشتہ کوآرڈینیٹر دیکھ سکتی ہیں)';
 
   @override
   String get phone => 'فون (واٹس ایپ)';

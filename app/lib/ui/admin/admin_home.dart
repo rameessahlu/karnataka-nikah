@@ -8,7 +8,7 @@ import 'admin_lists.dart';
 import 'admin_settings.dart';
 import 'profile_form.dart';
 
-/// The helper's screens: profiles, accepted interests, reports, settings.
+/// The Rishta Coordinator's screens: profiles, accepted interests, reports, settings.
 class AdminHome extends StatelessWidget {
   const AdminHome({super.key});
 
@@ -20,7 +20,7 @@ class AdminHome extends StatelessWidget {
       length: 4,
       child: Scaffold(
         appBar: AppBar(
-          title: Text(l.tabHelper),
+          title: Text(l.tabCoordinator),
           actions: [
             const LanguageButton(),
             if (!s.isMember) IconButton(icon: const Icon(Icons.logout), tooltip: l.logout, onPressed: s.logOut),

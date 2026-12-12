@@ -81,7 +81,7 @@ class Api {
   static Stream<AppConfig> config() =>
       db.doc('config/app').snapshots().map((d) => AppConfig(d.data() ?? {}));
 
-  // ----- helper -----
+  // ----- Rishta Coordinator -----
 
   static Stream<List<Profile>> allProfiles() => db
       .collection('profiles')

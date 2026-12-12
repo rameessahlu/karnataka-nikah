@@ -23,7 +23,7 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     final s = context.watch<Session>();
     final l = context.l;
-    // The helper's own account has no family profile: show only her screens.
+    // The Rishta Coordinator's own account has no family profile: show only her screens.
     if (!s.isMember) return const AdminHome();
 
     final pages = <Widget>[
@@ -54,7 +54,7 @@ class _HomeScreenState extends State<HomeScreen> {
             label: l.tabInterests,
           ),
           NavigationDestination(icon: const Icon(Icons.person_outline), label: l.tabAccount),
-          if (s.isAdmin) NavigationDestination(icon: const Icon(Icons.verified_user_outlined), label: l.tabHelper),
+          if (s.isAdmin) NavigationDestination(icon: const Icon(Icons.verified_user_outlined), label: l.tabCoordinator),
         ],
       ),
     );

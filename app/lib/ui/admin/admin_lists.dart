@@ -71,7 +71,7 @@ class _AdminProfilesTabState extends State<AdminProfilesTab> {
   }
 }
 
-/// Accepted interests: the helper shares contacts on WhatsApp and
+/// Accepted interests: the Rishta Coordinator shares contacts on WhatsApp and
 /// collects the fee when it applies.
 class AdminAcceptedTab extends StatefulWidget {
   const AdminAcceptedTab({super.key});

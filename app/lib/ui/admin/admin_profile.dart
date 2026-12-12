@@ -8,7 +8,7 @@ import '../common.dart';
 import '../profile_view.dart';
 import 'profile_form.dart';
 
-/// One profile, as the helper sees it: details, private phone numbers,
+/// One profile, as the Rishta Coordinator sees it: details, private phone numbers,
 /// and the buttons to reset the password, change status or delete.
 class AdminProfileScreen extends StatelessWidget {
   const AdminProfileScreen({super.key, required this.profileId});

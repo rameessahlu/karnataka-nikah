@@ -17,7 +17,7 @@ You collect everything on **WhatsApp**. Verified profiles are listed in our **ap
 3. **Verify.** Call the person **or** a parent. Check one ID (Aadhaar with the number hidden, a voter ID or a driving licence). Make sure the name, age and town match.
 4. **Add them to the app.** Type the details into the app. Do not add the phone number or photos to the app.
 5. **Send the login.** Make a username and a first password for the family, and send them on WhatsApp. The family sets their own password the first time they log in.
-6. **Handle requests to connect.** When a family wants to connect with a profile in the app, they will tell you on WhatsApp. Ask the other family if they agree.
+6. **Handle requests to connect.** A family can ask to connect in two ways: by telling you on WhatsApp, or by sending a request to another family in the app. Requests sent in the app also come to you. Either way, check that **both** families have accepted. If a request came on WhatsApp, ask the other family yourself. Never share any contact until both have said yes.
 7. **Share contacts if they say yes.** Share the photos and phone numbers with both families on WhatsApp. For the first 6 months this is free. After that, first ask the family that made the request for ₹100 by UPI, and share contacts once it comes in. If the other family says no, nobody pays anything.
 8. **Answer questions.** Reply to families on WhatsApp the same day.
 

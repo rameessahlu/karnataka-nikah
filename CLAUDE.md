@@ -13,6 +13,7 @@ Right now the repo holds plans and notes only. There is no code yet.
 - **Collected on WhatsApp.** Families share details directly on WhatsApp or by phone. No form.
 - **Manual verification always.** The helper calls the person or a parent and checks one ID before a profile goes in the app.
 - **Invite-only app (Firebase).** The helper adds each verified profile and creates a username and first password for the family, sent on WhatsApp. The family sets its own password on first login. No self sign-up.
+- **Connect requests:** families ask on WhatsApp or send a request to another family in the app. App requests also reach the helper, who checks both families accepted before sharing contacts.
 - **What the app shows:** all profile details to logged-in families, but never phone numbers or photos. Those are shared by hand on WhatsApp.
 - **Pricing:** free for the first 6 months. After that, joining and looking stay free, and the family that asks to connect pays ₹100 (UPI), only when the other family accepts. If they decline, nothing is charged. Contacts are shared only if the other family agrees. Optional happiness gifts are never asked for. No upsells, no hidden charges. (Replaced the earlier "free first year, then ₹500 for 4 months".)
 - **Profiles stay until marriage.** Nobody is removed until the helper confirms they married. "Engaged" and "On hold" pause a profile without deleting. Exceptions: a family's own request to delete (DPDP Act, Play Store rules) and scammers.

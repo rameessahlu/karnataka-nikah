@@ -11,7 +11,7 @@ A local Muslim woman from Shivamogga checks every profile by hand and looks afte
 - **Listed in an invite-only app.** She adds each verified profile to the app and gives the family a username and first password on WhatsApp. They set their own password on first login. Nobody can sign up alone.
 - **Details open, contacts closed.** Logged-in families see all profile details, but not phone numbers or photos.
 - **Listed until married.** A profile stays in the app until the helper confirms the person got married. She can mark it "Engaged" or "On hold" instead of deleting it. A family can always ask to remove its own profile.
-- **Contacts only when both agree.** When a family asks to connect, she asks the other family. If they agree, she shares photos and phone numbers on WhatsApp.
+- **Contacts only when both agree.** A family can ask to connect on WhatsApp or send a request in the app. Every request comes to the helper, and she checks that both families have accepted. If they agree, she shares photos and phone numbers on WhatsApp.
 
 ## Pricing
 

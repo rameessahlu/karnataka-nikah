@@ -17,7 +17,7 @@ Saari details aap **WhatsApp** par lengi. Verify kiye gaye profiles hamare **app
 3. **Verify kijiye.** Ladke ya ladki **ya** unke walid ya walida se phone par baat kijiye. Ek ID check kijiye (Aadhaar, jiska number chhupa ho, ya voter ID ya driving licence). Naam, umar aur shehar match hone chahiye.
 4. **App mein daaliye.** Details app mein bhariye. Phone number aur photo app mein mat daaliye.
 5. **Login bhejiye.** Family ke liye ek username aur pehla password banaiye, aur WhatsApp par bhejiye. Family pehli baar login karte waqt apna password khud badlegi.
-6. **Milne ki request sambhaliye.** Jab koi family app mein kisi profile se milna chahe, wo aapko WhatsApp par batayegi. Doosri family se poochhiye ki kya wo raazi hain.
+6. **Milne ki request sambhaliye.** Family do tarah se request bhej sakti hai: aapko WhatsApp par bata kar, ya app mein doosri family ko request bhej kar. App wali request bhi aapke paas aayegi. Dono haalat mein check kijiye ki **dono** families ne haan kahi hai. Agar request WhatsApp par aayi ho, to doosri family se aap khud poochhiye. Jab tak dono haan na kahein, koi contact mat dijiye.
 7. **Haan ho to contact dijiye.** Dono families ko photo aur phone number WhatsApp par dijiye. Pehle 6 mahine ye free hai. Uske baad, request karne wali family se pehle UPI se ₹100 lijiye, aur paisa aane ke baad contact dijiye. Agar doosri family mana kare, to koi paisa nahi lagega.
 8. **Sawaalon ka jawab dijiye.** Families ko usi din WhatsApp par jawab dijiye.
 

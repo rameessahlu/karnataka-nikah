@@ -21,7 +21,7 @@ Everything is collected on **WhatsApp**. Verified profiles are listed in a simpl
 2. She calls the family to verify the profile (see her daily routine below).
 3. Once a profile is verified, she adds it to the app and makes a login for the family: a username and a first password. She sends these to the family on WhatsApp. The family sets their own password the first time they log in.
 4. Families log in and see all the details of other profiles: name, age, education, job, family details, community and what they want in a match. **Phone numbers and photos are not shown in the app.**
-5. When a family wants to connect with a profile, they tell her on WhatsApp. She asks the other family.
+5. When a family wants to connect with a profile, they tell her on WhatsApp or send a request to that family in the app. App requests also come to her. She checks that both families have accepted, and asks the other family herself if the request came on WhatsApp.
 6. If the other family agrees, she shares the photos and phone numbers with both families on WhatsApp. For the first 6 months this is free. After that, the family that asked pays ₹100 first (see Pricing).
 
 **Profiles stay listed until marriage.** Nobody is removed from the app until she has confirmed they got married. She can mark a profile "Engaged" or "On hold" to pause it without deleting it. Two exceptions: if a family asks to remove its own profile, she removes it (the DPDP Act and Play Store rules require this), and scammers are removed straight away.

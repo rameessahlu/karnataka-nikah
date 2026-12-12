@@ -1,4 +1,6 @@
-# Your Work Plan: Nikah Service for Karnataka
+# Rishta Coordinator: Your Work Plan
+
+*Nikah Service for Karnataka*
 
 ## What we are doing
 
@@ -9,6 +11,28 @@ You collect everything on **WhatsApp**. Verified profiles are listed in our **ap
 ## Your target
 
 **Find and verify 30 to 50 new profiles every month.**
+
+## Where you can grow
+
+You start as our **Rishta Coordinator**. As the service grows to new towns, you can move up. Each step comes when you are ready and the service needs it.
+
+**1. Rishta Coordinator (now)**
+- You handle profiles, requests and contacts.
+- To do well: verify 30 to 50 profiles a month, reply to families the same day, and follow every rule in this plan.
+
+**2. Senior Coordinator**
+- You train and check new coordinators when we add towns like Davangere and Chikkamagaluru.
+- What you need: about 300 verified profiles done by you, families who trust you, very few complaints, and the first nikahs from our matches.
+
+**3. Regional Manager**
+- You run a whole area, such as Shivamogga district, with a few coordinators working with you.
+- What you need: coordinators you trained doing good work, and the area meeting its targets every month.
+
+**4. Operations Head**
+- You run the service day to day across Karnataka, working directly with Ramees.
+- What you need: success as Regional Manager, and the trust of families, masjid committees and the team across many areas.
+
+Your experience with families is what makes this service work. The better it grows, the bigger your role becomes.
 
 ## What you do
 

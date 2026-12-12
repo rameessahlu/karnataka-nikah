@@ -6,12 +6,12 @@ A local Muslim woman from Shivamogga checks every profile by hand and looks afte
 
 ## How it works
 
-- **Collected on WhatsApp.** There is no form. Families send their details straight to a WhatsApp Business number (a photo, a biodata, a voice note or a message), or the helper takes them over the phone.
-- **Checked by hand.** The helper verifies the family on the phone and checks one ID.
+- **Collected on WhatsApp.** There is no form. Families send their details straight to a WhatsApp Business number (a photo, a biodata, a voice note or a message), or the Rishta Coordinator takes them over the phone.
+- **Checked by hand.** The Rishta Coordinator verifies the family on the phone and checks one ID.
 - **Listed in an invite-only app.** She adds each verified profile to the app and gives the family a username and first password on WhatsApp. They set their own password on first login. Nobody can sign up alone.
 - **Details open, contacts closed.** Logged-in families see all profile details, but not phone numbers or photos.
-- **Listed until married.** A profile stays in the app until the helper confirms the person got married. She can mark it "Engaged" or "On hold" instead of deleting it. A family can always ask to remove its own profile.
-- **Contacts only when both agree.** A family can ask to connect on WhatsApp or send a request in the app. Every request comes to the helper, and she checks that both families have accepted. If they agree, she shares photos and phone numbers on WhatsApp.
+- **Listed until married.** A profile stays in the app until the Rishta Coordinator confirms the person got married. She can mark it "Engaged" or "On hold" instead of deleting it. A family can always ask to remove its own profile.
+- **Contacts only when both agree.** A family can ask to connect on WhatsApp or send a request in the app. Every request comes to the Rishta Coordinator, and she checks that both families have accepted. If they agree, she shares photos and phone numbers on WhatsApp.
 
 ## Pricing
 
@@ -24,8 +24,8 @@ Local bureaus charge about ₹5,000 for 3 months, and the big apps charge ₹4,0
 
 ## Rules we follow
 
-- **Age:** we only list men aged 21 or over and women aged 18 or over, the legal ages for marriage. The helper checks age on the ID. We never list a minor.
-- **The person's own consent:** if a parent registers someone, the helper confirms the son or daughter agrees to be listed.
+- **Age:** we only list men aged 21 or over and women aged 18 or over, the legal ages for marriage. The Rishta Coordinator checks age on the ID. We never list a minor.
+- **The person's own consent:** if a parent registers someone, the Rishta Coordinator confirms the son or daughter agrees to be listed.
 - **Data protection (DPDP Act):** we ask before saving details, use them only for matchmaking, keep them private, share numbers and photos only when both families agree, delete them when asked, and delete ID copies after checking.
 - **Honest service:** we never promise a marriage, we remove fake or abusive profiles quickly, and complaints go to Ramees as the grievance contact.
 
@@ -60,8 +60,8 @@ Full research: [Karnataka Muslim matrimony: competitor check](https://claude.ai/
 
 ## Documents
 
-- [Launch plan](docs/launch-plan.md): the full plan, with steps, pricing, the helper's daily routine, privacy rules, targets and risks.
-- [Helper work plan (English)](docs/helper-plan.md): a short plan for the helper.
-- [Helper work plan (Roman Urdu)](docs/helper-plan-roman-urdu.md): the same plan in Roman Urdu.
+- [Launch plan](docs/launch-plan.md): the full plan, with steps, pricing, the Rishta Coordinator's daily routine, privacy rules, targets and risks.
+- [Rishta Coordinator work plan (English)](docs/coordinator-plan.md): her daily work, rules and where she can grow.
+- [Rishta Coordinator work plan (Roman Urdu)](docs/coordinator-plan-roman-urdu.md), also as a [PDF](docs/coordinator-plan-roman-urdu.pdf): the same plan in Roman Urdu.
 
 Some early ideas were later dropped: a Google Form, a price of ₹2,000 to ₹3,000, and "free for a year, then ₹500 for 4 months". The decisions in this README and the launch plan are the current ones.

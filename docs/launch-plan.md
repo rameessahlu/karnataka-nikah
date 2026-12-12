@@ -4,7 +4,7 @@
 
 ## The idea in one line
 
-A trusted nikah matchmaking service for Muslims across Karnataka. It starts in Shivamogga and nearby towns, then grows to the whole state. A local Muslim woman checks every profile by hand and talks to families herself. Details are collected on WhatsApp, and verified profiles are listed in a simple app.
+A trusted nikah matchmaking service for Muslims across Karnataka. It starts in Shivamogga and nearby towns, then grows to the whole state. A local Muslim woman, our **Rishta Coordinator**, checks every profile by hand and talks to families herself. Details are collected on WhatsApp, and verified profiles are listed in a simple app.
 
 ## Why this can work
 
@@ -56,7 +56,7 @@ Later, grow to Davangere and Chikkamagaluru, and then Bangalore.
 
 This is far cheaper than local bureaus (₹5,000 for 3 months) and big apps (₹4,000 to ₹7,000 for 3 months).
 
-**Your cost:** her pay is about ₹60,000 a year. Phone, data and printing cost a little more. The app costs about $25 once for the Play Store account and about ₹800 a year for a domain.
+**Your cost:** the Rishta Coordinator's pay is about ₹60,000 a year. Phone, data and printing cost a little more. The app costs about $25 once for the Play Store account and about ₹800 a year for a domain.
 
 **How it pays back:** there is no income in the first 6 months, so you pay her about ₹30,000 yourself. After that, each accepted request brings in ₹100. To cover her ₹5,000 a month you need about 50 accepted requests a month. That will take a few hundred profiles, so expect to keep paying part of her pay for a while.
 

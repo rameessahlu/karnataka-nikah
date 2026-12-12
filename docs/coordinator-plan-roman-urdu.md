@@ -1,4 +1,6 @@
-# Aapka Kaam ka Plan: Karnataka ke liye Nikah Service
+# Rishta Coordinator: Aapka Kaam ka Plan
+
+*Karnataka ke liye Nikah Service*
 
 ## Hum kya kar rahe hain
 
@@ -9,6 +11,28 @@ Saari details aap **WhatsApp** par lengi. Verify kiye gaye profiles hamare **app
 ## Aapka target
 
 **Har mahine 30 se 50 naye profiles dhoondhna aur verify karna.**
+
+## Aap kahan tak badh sakti hain
+
+Aap hamari **Rishta Coordinator** ke taur par shuru karti hain. Jaise jaise service naye shehron mein badhegi, aap bhi aage badh sakti hain. Har qadam tab aayega jab aap taiyaar hon aur service ko zaroorat ho.
+
+**1. Rishta Coordinator (abhi)**
+- Aap profiles, requests aur contacts sambhalti hain.
+- Achha kaam: har mahine 30 se 50 profiles verify kijiye, families ko usi din jawab dijiye, aur is plan ke har qaide ko maaniye.
+
+**2. Senior Coordinator**
+- Jab hum Davangere aur Chikkamagaluru jaise naye shehar jodenge, aap naye coordinators ko sikhayengi aur unka kaam check karengi.
+- Kya chahiye: aapke haathon lagbhag 300 verified profiles, families ka aap par bharosa, bahut kam shikayatein, aur hamare rishton se pehle nikah.
+
+**3. Regional Manager**
+- Aap poora ilaqa chalayengi, jaise Shivamogga district, aur kuch coordinators aapke saath kaam karenge.
+- Kya chahiye: aapke sikhaye coordinators achha kaam karein, aur ilaqa har mahine apna target poora kare.
+
+**4. Operations Head**
+- Aap poore Karnataka mein service roz chalayengi, seedha Ramees ke saath.
+- Kya chahiye: Regional Manager ke taur par kamyabi, aur kai ilaqon mein families, masjid committees aur team ka bharosa.
+
+Families ke saath aapka tajurba hi is service ki taaqat hai. Service jitni badhegi, aapka role utna bada hoga.
 
 ## Aapko kya karna hai
 

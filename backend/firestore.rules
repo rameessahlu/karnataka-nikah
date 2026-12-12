@@ -1,0 +1,111 @@
+rules_version = '2';
+
+// Who can read and write what.
+// Families can only read. Anything that changes data for a family goes
+// through a Cloud Function (see functions/src/index.ts), except three small
+// things on their own user record: finishing the first-password step,
+// accepting the terms, and their block list.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function isAdmin() {
+      return signedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+    function me() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+    function isMember() {
+      return signedIn()
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid))
+        && me().active == true;
+    }
+    function onlyChanges(keys) {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(keys);
+    }
+
+    // Rishta Coordinator and owner accounts. Added by hand in the Firebase console.
+    match /admins/{uid} {
+      allow read: if signedIn() && request.auth.uid == uid;
+      allow write: if false;
+    }
+
+    // One record per login: username, which profile it owns, settings.
+    match /users/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isAdmin());
+      allow update: if signedIn() && request.auth.uid == uid
+        && resource.data.active == true
+        && onlyChanges(['mustChangePassword', 'termsAcceptedAt', 'blockedProfileIds'])
+        && request.resource.data.mustChangePassword in [resource.data.mustChangePassword, false]
+        && (request.resource.data.termsAcceptedAt == resource.data.termsAcceptedAt
+            || request.resource.data.termsAcceptedAt == request.time)
+        && request.resource.data.blockedProfileIds is list
+        && request.resource.data.blockedProfileIds.size() <= 500;
+      allow create, delete: if false;
+    }
+
+    // What families see. Never holds phone numbers or photos.
+    match /profiles/{profileId} {
+      allow read: if isAdmin()
+        || (isMember() && (resource.data.status == 'active'
+                           || resource.data.ownerUid == request.auth.uid));
+      // The Rishta Coordinator may fix details. Code, owner and status change only
+      // through Cloud Functions.
+      allow update: if isAdmin()
+        && !request.resource.data.diff(resource.data).affectedKeys()
+              .hasAny(['code', 'ownerUid', 'status', 'createdAt', 'verifiedAt', 'verifiedBy']);
+      allow create, delete: if false;
+    }
+
+    // Phone numbers, guardian, ID-check note. Rishta Coordinator only.
+    match /private/{profileId} {
+      allow read: if isAdmin();
+      allow update: if isAdmin()
+        && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['uid', 'username']);
+      allow create, delete: if false;
+    }
+
+    // Interests between families. Created and answered through Cloud Functions.
+    match /interests/{id} {
+      allow read: if isAdmin()
+        || (isMember() && (resource.data.fromUid == request.auth.uid
+                           || resource.data.toUid == request.auth.uid));
+      // The Rishta Coordinator records that the fee came in and that contacts were shared.
+      allow update: if isAdmin()
+        && onlyChanges(['feePaid', 'contactsShared', 'coordinatorNote', 'handledAt']);
+      allow create, delete: if false;
+    }
+
+    // "Report this profile". Families can write, only the Rishta Coordinator can read.
+    match /reports/{id} {
+      allow create: if isMember()
+        && request.resource.data.keys().hasOnly(['reporterUid', 'profileId', 'reason', 'details', 'status', 'createdAt'])
+        && request.resource.data.reporterUid == request.auth.uid
+        && request.resource.data.profileId is string
+        && request.resource.data.reason in ['fake', 'money', 'rude', 'married', 'other']
+        && request.resource.data.details is string
+        && request.resource.data.details.size() <= 1000
+        && request.resource.data.status == 'open'
+        && request.resource.data.createdAt == request.time;
+      allow read: if isAdmin();
+      allow update: if isAdmin() && onlyChanges(['status', 'coordinatorNote']);
+      allow delete: if false;
+    }
+
+    // App settings: free period end date, fee, support WhatsApp number.
+    match /config/{doc} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+
+    match /statusLog/{id} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+
+    // Counters and daily limits are only touched by Cloud Functions.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -63,5 +63,7 @@ Full research: [Karnataka Muslim matrimony: competitor check](https://claude.ai/
 - [Launch plan](docs/launch-plan.md): the full plan, with steps, pricing, the Rishta Coordinator's daily routine, privacy rules, targets and risks.
 - [Rishta Coordinator work plan (English)](docs/coordinator-plan.md): her daily work, rules and where she can grow.
 - [Rishta Coordinator work plan (Roman Urdu)](docs/coordinator-plan-roman-urdu.md), also as a [PDF](docs/coordinator-plan-roman-urdu.pdf): the same plan in Roman Urdu.
+- [The app](app/README.md): how the app is built, how to set it up, and how the Rishta Coordinator uses it.
+- [Play Store checklist](docs/play-store-checklist.md): what Google asks for before the app goes live.
 
 Some early ideas were later dropped: a Google Form, a price of ₹2,000 to ₹3,000, and "free for a year, then ₹500 for 4 months". The decisions in this README and the launch plan are the current ones.
